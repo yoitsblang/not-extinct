@@ -30,6 +30,8 @@ The World Checklist of Vascular Plants, kept by the Royal Botanic Gardens, Kew, 
 | *Viola weberbaueri* | Peru | [2020](https://www.inaturalist.org/observations/75398025) | 2020 | 2 | 1 |
 | *Zaluzianskya lanigera* | Cape Provinces | [2023](https://www.inaturalist.org/observations/181765680) | 2026 | 15 | 11 |
 
+*Castilleja guadalupensis* carries one open question. The island has other paintbrushes, and a photo is weaker than a specimen. A specialist for the genus named all four records from the photos (long spoon-shaped leaves, branched hairs), and the place fits [Eastwood 1929](https://archive.org/details/biostor-78339), who gives the western cliff for the old collection, while [Moran 1969](https://archive.org/details/biostor-176557) knew the island's other shrubby one only from the south end and an islet. A pressed plant would settle it.
+
 "No earlier report" means nothing in these places: the Recently Extinct Plants and Animals Database (REPAD), Crossref, Europe PMC, 26 CREW newsletters and reports from 2005 to 2026 (the full November 2022 issue was not available to me), and web searches by two separate readers. There may still be one.
 
 ## 2 with partial signs
