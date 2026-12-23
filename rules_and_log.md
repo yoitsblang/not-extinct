@@ -40,3 +40,5 @@ A species counts in the total only when both readers independently say WILD. Eve
 - Tulbaghia cominsii moved back in. CREW's newsletter of November 2023 says it was rediscovered in 2017 after the only known population was destroyed in 2010. REPAD's "managed population" refers to the earlier plants. Both readers had called it alive.
 - The count stays 52, with one plant swapped. Earlier report: 34. Partial signs: 2 (Cyrtandra kohalae, Halodule bermudensis). None found: 16.
 - Four more plants are reported alive or found again by CREW but are not in the count, because the photo rule was not met: Annesorhiza thunbergii (second collection after 236 years, newsletter 6), Dierama elatum (newsletter 19), Selago polycephala (newsletter 21, nine sites) and Turraea streyi (newsletter 2012, "may be extinct again").
+
+**11:29.** One e-mail to Kew's address for this dataset, with the link to the table. No answer yet.
