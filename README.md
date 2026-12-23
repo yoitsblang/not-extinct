@@ -8,6 +8,8 @@ The World Checklist of Vascular Plants, kept by the Royal Botanic Gardens, Kew, 
 
 **The people who found these plants are the photographers and the botanists who named them.** Many finds were well known locally. South Africa's volunteer programme CREW alone has reported 12 of them in its newsletters. This page only puts the finds and the June 2026 file next to each other.
 
+**New, 23 December 2026:** the same question for the [United States and Canada, state by state](us-canada/README.md): 772 species marked as gone from a state have photo records there since 2000, and in a random sample about half of them were really alive and wild.
+
 ## 16 plants with no earlier report that I could find
 | Species | Native place in Kew's list | Photo | Newest photo | Records | Photographers |
 |---|---|---|---|---|---|
