@@ -8,6 +8,8 @@ The World Checklist of Vascular Plants, kept by the Royal Botanic Gardens, Kew, 
 
 **The people who found these plants are the photographers and the botanists who named them.** Many finds were well known locally. South Africa's volunteer programme CREW alone has reported 12 of them in its newsletters. This page only puts the finds and the June 2026 file next to each other.
 
+**Kew has updated its list (23 December 2026).** I sent this page to Kew. The editor of the checklist looked at all 52 and changed the entries the same day. The tables below still describe the June 2026 file.
+
 **New, 23 December 2026:** the same question for the [United States and Canada, state by state](us-canada/README.md): 772 species marked as gone from a state have photo records there since 2000, and in a random sample about half of them were really alive and wild.
 
 ## 16 plants with no earlier report that I could find
@@ -113,6 +115,26 @@ The same search for the 951 species the IUCN Red List calls Extinct (28 July 202
 ## A separate check changed this page before it went up
 The first draft said that 35 of the plants had no earlier report. A separate checker, told to prove that wrong, found reports for 15 of them. Reading the whole CREW archive then added two more, and brought back one plant I had taken out. The log has every change.
 
+## Nine more with a published report
+For the plants without a photo I looked for papers and official reports, starting from REPAD, and read what I could at the source. Nine more of the 848 were found alive. None of them is in the count of 52, because there is no photo record that meets the rule.
+
+| Species | Native place in Kew's list | What was found | Source |
+|---|---|---|---|
+| *Christiana vescoana* | Society Is. | found again in 2003; IUCN lists it as Endangered | [Assessment, 2023](https://doi.org/10.2305/iucn.uk.2024-1.rlts.t38983a236677001.fr) |
+| *Indigofera efoliata* | New South Wales | found again near Geurie in spring 2021, 66 years after the last collection | [New South Wales government](https://threatenedspecies.bionet.nsw.gov.au/profile?id=10429) |
+| *Kadua coriacea* | Hawaii | 129 wild plants counted in 2024 | [US Fish and Wildlife Service, five-year review](https://ecosphere-documents-production-public.s3.amazonaws.com/sams/public_docs/species_nonpublish/28458.pdf) |
+| *Lachenalia macgregoriorum* | Cape Provinces | rediscovery described in 2017 | [Duncan 2017, Phytotaxa](https://doi.org/10.11646/phytotaxa.316.3.5) |
+| *Lachenalia martleyi* | Cape Provinces | small flowering population, September 2014 | [Duncan 2017, Phytotaxa](https://doi.org/10.11646/phytotaxa.316.3.5) |
+| *Pedicularis humilis* | China South-Central | 300 flowering plants at three sites in 2015 | [Li and others 2016, Oryx](https://doi.org/10.1017/S0030605316000016) |
+| *Solanum ruvu* | Tanzania | nine plants, 2023 | [Binggeli and others 2026](https://doi.org/10.2982/028.115.801) |
+| *Syzygium palghatense* | India | found again by 2002; three adult trees known in 2023 | [Paper of 2023](https://mesasmabicollege.edu.in/public/uploads/journal/1706527104.pdf) |
+| *Turraea streyi* | KwaZulu-Natal | 50 to 100 plants, 2020 | [Mhlongo 2020, PlantLife](https://plantlifesouthafrica.blogspot.com/2020/12/plantlife-volume-508-december-2020.html) |
+
+I read the source itself or its summary for six of them. For *Christiana vescoana*, *Syzygium palghatense* and *Turraea streyi* I had only extracts and the IUCN category.
+
+## Still missing: 787 plants to look for
+These are the ones where I have no good evidence of a living wild plant. Some are kept alive in gardens, and some may have been found without my knowing. They are in [data/still_missing.csv](data/still_missing.csv), with the place each came from. The places with the most: Cape Provinces (90), Hawaii (79), Sri Lanka (59), Mauritius (32), Brazil Southeast (25), Philippines (21), Western Australia (19), Cuba (19). If you live near one, a photo on iNaturalist is enough to start. Please don't pick anything, and let iNaturalist hide the exact spot of a rare plant.
+
 ## Other signs that some entries need a second look
 **The two world lists differ.** 207 of the 848 have an IUCN entry under the same name. IUCN calls 88 of them Extinct and 22 Extinct in the Wild. It lists 68 as still existing: 56 Critically Endangered, 9 Endangered and 3 Least Concern. For 29 it says there is not enough information. Some of the Critically Endangered ones carry the tag "possibly extinct", which the file I used does not show. 14 more have an IUCN entry under another name.
 
@@ -124,6 +146,7 @@ The first draft said that 35 of the plants had no earlier report. A separate che
 - `data/alive_62.csv` the tables above, with sources, IUCN and South African status
 - `data/photo_cases_145_two_readers.csv` every photo case with both answers
 - `data/specimen_leads.csv` the museum label cases with both answers
+- `data/still_missing.csv` the 787 plants I have no good evidence for, with places
 - `data/two_world_lists_207.csv` where Kew and IUCN can be compared
 - `data/south_africa.csv` Kew next to South Africa's own list
 - `data/kew_extinct_848_checked.csv` all 848 with everything found
