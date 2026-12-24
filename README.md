@@ -118,6 +118,8 @@ The first draft said that 35 of the plants had no earlier report. A separate che
 ## Nine more with a published report
 For the plants without a photo I looked for papers and official reports, starting from REPAD, and read what I could at the source. Nine more of the 848 were found alive. None of them is in the count of 52, because there is no photo record that meets the rule.
 
+**Kew has updated these nine too (24 December 2026).** The tables here still describe the June 2026 file.
+
 | Species | Native place in Kew's list | What was found | Source |
 |---|---|---|---|
 | *Christiana vescoana* | Society Is. | found again in 2003; IUCN lists it as Endangered | [Assessment, 2023](https://doi.org/10.2305/iucn.uk.2024-1.rlts.t38983a236677001.fr) |
