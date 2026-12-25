@@ -10,7 +10,9 @@ The World Checklist of Vascular Plants, kept by the Royal Botanic Gardens, Kew, 
 
 **Kew has updated its list (23 December 2026).** I sent this page to Kew. The editor of the checklist looked at all 52 and changed the entries the same day. The tables below still describe the June 2026 file.
 
-**New, 23 December 2026:** the same question for the [United States and Canada, state by state](us-canada/README.md): 772 species marked as gone from a state have photo records there since 2000, and in a random sample about half of them were really alive and wild.
+**New, 24 December 2026:** [plants marked as extinct in one country or state only](regions/README.md). Of 1,203 such marks, 127 have good records since 2000, and **69 turned out to be living wild plants** when checked one by one.
+
+**23 December 2026:** the same question for the [United States and Canada, state by state](us-canada/README.md): 772 species marked as gone from a state have photo records there since 2000, and in a random sample about half of them were really alive and wild.
 
 ## 16 plants with no earlier report that I could find
 | Species | Native place in Kew's list | Photo | Newest photo | Records | Photographers |
